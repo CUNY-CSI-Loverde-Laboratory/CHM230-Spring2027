@@ -1,18 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="CHM 230 logo: a neural network above a water molecule">
   <title>CHM 230 logo</title>
-  <rect x="0" y="0" width="120" height="120" rx="26" fill="#0B5F86"/>
-  <g stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" opacity="0.72"><line x1="28" y1="20" x2="60" y2="28"/><line x1="28" y1="20" x2="60" y2="44"/><line x1="28" y1="36" x2="60" y2="28"/><line x1="28" y1="36" x2="60" y2="44"/><line x1="28" y1="52" x2="60" y2="28"/><line x1="28" y1="52" x2="60" y2="44"/><line x1="60" y1="28" x2="92" y2="20"/><line x1="60" y1="28" x2="92" y2="36"/><line x1="60" y1="28" x2="92" y2="52"/><line x1="60" y1="44" x2="92" y2="20"/><line x1="60" y1="44" x2="92" y2="36"/><line x1="60" y1="44" x2="92" y2="52"/></g>
-  <g stroke="#0B5F86" stroke-width="2.5"><circle cx="28" cy="20" r="6.5" fill="#FFFFFF"/><circle cx="28" cy="36" r="6.5" fill="#FFFFFF"/><circle cx="28" cy="52" r="6.5" fill="#FFFFFF"/><circle cx="60" cy="28" r="7" fill="#F2B134"/><circle cx="60" cy="44" r="7" fill="#F2B134"/><circle cx="92" cy="20" r="6.5" fill="#FFFFFF"/><circle cx="92" cy="36" r="6.5" fill="#FFFFFF"/><circle cx="92" cy="52" r="6.5" fill="#FFFFFF"/></g>
+  <rect x="0" y="0" width="120" height="120" rx="26" fill="#152637"/>
+  <g stroke="#2CA8AC" stroke-width="2.6" stroke-linecap="round" opacity="0.9"><line x1="28" y1="20" x2="60" y2="28"/><line x1="28" y1="20" x2="60" y2="44"/><line x1="28" y1="36" x2="60" y2="28"/><line x1="28" y1="36" x2="60" y2="44"/><line x1="28" y1="52" x2="60" y2="28"/><line x1="28" y1="52" x2="60" y2="44"/><line x1="60" y1="28" x2="92" y2="20"/><line x1="60" y1="28" x2="92" y2="36"/><line x1="60" y1="28" x2="92" y2="52"/><line x1="60" y1="44" x2="92" y2="20"/><line x1="60" y1="44" x2="92" y2="36"/><line x1="60" y1="44" x2="92" y2="52"/></g>
+  <g stroke="#152637" stroke-width="2.5"><circle cx="28" cy="20" r="6.5" fill="#2CA8AC"/><circle cx="28" cy="36" r="6.5" fill="#2CA8AC"/><circle cx="28" cy="52" r="6.5" fill="#2CA8AC"/><circle cx="60" cy="28" r="7" fill="#B5E1E2"/><circle cx="60" cy="44" r="7" fill="#B5E1E2"/><circle cx="92" cy="20" r="6.5" fill="#2CA8AC"/><circle cx="92" cy="36" r="6.5" fill="#2CA8AC"/><circle cx="92" cy="52" r="6.5" fill="#2CA8AC"/></g>
   <g stroke="#FFFFFF" stroke-width="5.5" stroke-linecap="round">
     <line x1="60" y1="76" x2="35.5" y2="95"/>
     <line x1="60" y1="76" x2="84.5" y2="95"/>
   </g>
-  <circle cx="60" cy="76" r="16" fill="#EF5A4A" stroke="#0B5F86" stroke-width="2.5"/>
-  <circle cx="35.5" cy="95" r="11" fill="#FFFFFF" stroke="#0B5F86" stroke-width="2.5"/>
-  <circle cx="84.5" cy="95" r="11" fill="#FFFFFF" stroke="#0B5F86" stroke-width="2.5"/>
-  <g font-family="'Space Grotesk', 'Helvetica Neue', Arial, sans-serif" font-weight="700" text-anchor="middle">
+  <circle cx="60" cy="76" r="16" fill="#2CA8AC" stroke="#152637" stroke-width="2.5"/>
+  <circle cx="35.5" cy="95" r="11" fill="#FFFFFF" stroke="#152637" stroke-width="2.5"/>
+  <circle cx="84.5" cy="95" r="11" fill="#FFFFFF" stroke="#152637" stroke-width="2.5"/>
+  <g font-family="'Montserrat', 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif" font-weight="700" text-anchor="middle">
     <text x="60" y="82.6" font-size="19" fill="#FFFFFF">O</text>
-    <text x="35.5" y="100" font-size="14" fill="#0B5F86">H</text>
-    <text x="84.5" y="100" font-size="14" fill="#0B5F86">H</text>
+    <text x="35.5" y="100" font-size="14" fill="#152637">H</text>
+    <text x="84.5" y="100" font-size="14" fill="#152637">H</text>
   </g>
 </svg>
