@@ -1,4 +1,4 @@
-<img src="chm230-logo.svg" alt="CHM 230 logo: a water molecule with an AI spark" width="96" height="96">
+<img src="chm230-logo.svg" alt="CHM 230 logo: a water molecule above a neural network" width="96" height="96">
 
 # CHM 230: Introduction to Computational Chemistry with Artificial Intelligence
 
